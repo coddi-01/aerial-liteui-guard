@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_guard_label">Aerial Lite Home Guard</string>
+    <string name="lite_guard_description">Keeps the Home key and startup on Aerial Lite on TVs that do not let you change the launcher. Reads no screen content.</string>
+    <string name="lite_guard_on">Home Guard is on: the Home key now opens Aerial Lite</string>
+</resources>

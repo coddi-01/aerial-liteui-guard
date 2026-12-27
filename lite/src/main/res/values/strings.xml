@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Aerial Lite</string>
+
+    <!-- Home Guard: the accessibility service that keeps Home on Lite. -->
+    <string name="lite_guard_label">Aerial Lite 桌面守护</string>
+    <string name="lite_guard_description">在不允许更换桌面的电视上，把主页键和开机留在 Aerial Lite。不读取屏幕内容。</string>
+    <string name="lite_guard_on">桌面守护已开启：按主页键会回到 Aerial Lite</string>
+</resources>
